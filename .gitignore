@@ -1,0 +1,17 @@
+# dane (duże pliki pobierane skryptami)
+data/raw/taxi/*
+data/raw/weather/*
+data/raw/zones/*
+!data/raw/**/.gitkeep
+
+# dowody testów mogą być duże – dodawaj świadomie
+# tests/functional/evidence/*
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# system
+.DS_Store
