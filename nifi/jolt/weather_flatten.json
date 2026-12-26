@@ -1,0 +1,15 @@
+[
+  {
+    "operation": "shift",
+    "spec": {
+      "hourly": {
+        "time":           { "*": "[&].time_utc" },
+        "temperature_2m": { "*": "[&].temperature_2m" },
+        "precipitation":  { "*": "[&].precipitation" },
+        "snowfall":       { "*": "[&].snowfall" },
+        "wind_speed_10m": { "*": "[&].wind_speed_10m" },
+        "weather_code":   { "*": "[&].weather_code" }
+      }
+    }
+  }
+]
