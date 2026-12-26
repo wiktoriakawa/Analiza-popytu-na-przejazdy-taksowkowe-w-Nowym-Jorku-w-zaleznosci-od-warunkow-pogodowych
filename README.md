@@ -38,7 +38,8 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 - [x] Pobranie próbki danych
 - [x] Eksploracja schematów i jakości
-- [ ] Przepływy NiFi
+- [x] NiFi: pogoda → HDFS ([opis](docs/nifi_flows.md))
+- [ ] NiFi: kursy i strefy
 - [ ] Kafka
 - [ ] HDFS / Hive
 - [ ] Spark
