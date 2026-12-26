@@ -1,0 +1,8 @@
+Found 7 items
+-rw-r--r--   1 vagrant supergroup     413331 2026-12-26 15:28 /data/weather/weather_2019.parquet
+-rw-r--r--   1 vagrant supergroup     413925 2026-12-26 15:28 /data/weather/weather_2020.parquet
+-rw-r--r--   1 vagrant supergroup     412887 2026-12-26 15:28 /data/weather/weather_2021.parquet
+-rw-r--r--   1 vagrant supergroup     412988 2026-12-26 15:28 /data/weather/weather_2022.parquet
+-rw-r--r--   1 vagrant supergroup     412447 2026-12-26 15:28 /data/weather/weather_2023.parquet
+-rw-r--r--   1 vagrant supergroup     413440 2026-12-26 15:28 /data/weather/weather_2024.parquet
+-rw-r--r--   1 vagrant supergroup     412128 2026-12-26 15:28 /data/weather/weather_2025.parquet
